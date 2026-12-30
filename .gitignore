@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+config.json
+*.zip
+!SmokedFishRack-v*.zip
+*.log

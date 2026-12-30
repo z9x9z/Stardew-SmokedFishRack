@@ -1,0 +1,10 @@
+{
+  "Name": "熏鱼架",
+  "Author": "z9x9z",
+  "Version": "1.0.1",
+  "Description": "新增可制作的熏鱼架：用木头和纤维制作，每个架子可放两条鱼，第二天熏制成熏鱼；相邻的熏鱼架会连在一起，拿鱼点击可一键放满所有相连架子，点击一次即可收取全部熏鱼。",
+  "UniqueID": "z9x9z.SmokedFishRack",
+  "EntryDll": "SmokedFishRack.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}
